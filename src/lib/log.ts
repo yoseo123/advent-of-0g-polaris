@@ -4,6 +4,8 @@ import { dirname } from "node:path";
 export const LOG_PATH = "data/log.jsonl";
 export const SAVES_PATH = "data/saves.jsonl";
 export const GIFTS_PATH = "data/gifts.json";
+export const MEMOS_PATH = "data/memos.json";
+export const NOTES_PATH = "data/notes.md";
 
 export type LogEntry = { role: "user" | "assistant"; content: string; timestamp: string };
 
